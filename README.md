@@ -12,18 +12,6 @@ I'm Hossam, a computational biologist at Cairo University. I work mostly on mole
 
 I play guitar, and a lot of my side projects end up being about music or about learning languages.
 
-## Exercio
-
-[Exercio](https://github.com/SamDozer/exercio) is the project I'm proudest of. It's an offline-first guitar practice app for Android, written in Flutter. You build a routine out of sections with time targets and exercises with tempos, practice with timers and a metronome, and the app keeps a record of what you actually played.
-
-- Answer eight questions ("Guitar DNA") and it builds a routine on the phone that you can edit before saving. The same answers always give the same routine.
-- The metronome runs as an Android foreground service, so it keeps going with the screen locked.
-- Each attempt logs tempo, quality, fatigue and tuning, and the progress graphs come from those logs.
-- No account, no ads, no analytics. The app doesn't have internet permission. You can export all your data to one file, move it to a new phone, or delete it.
-- The practice logic (`practice_core`) is plain Dart, kept separate from the Flutter app, and CI checks that the packages only depend on each other in the allowed direction. The audio engine is Kotlin.
-
-The current release is v0.2.0, for Android 7 and newer. You can [download the APK](https://github.com/SamDozer/exercio/releases/latest); it isn't on the Play Store.
-
 ## Science
 
 - I'm currently an intern in [Pablo Jercog's team](https://sites.google.com/view/pablojercogteam/) (computational neuroscience of memory, Instituto Cajal, CSIC). I analyse calcium imaging of CA1 neurons in mice doing the 8-port maze task: how they encode place and heading, and whether that coding relates to learning a goal that changes every day.
@@ -35,7 +23,8 @@ The current release is v0.2.0, for Android 7 and newer. You can [download the AP
 
 ## Other projects
 
-- [neural-dsp-presets](https://github.com/SamDozer/neural-dsp-presets): about 1,170 community-made Neural DSP presets, de-duplicated and sorted by gain, band and effect, with Python tools that read the preset files and classify the tones.
+- [exercio](https://github.com/SamDozer/exercio): an offline guitar practice app for Android, written in Flutter. You build a routine or get one suggested from a few questions, then practice it with a timer and a metronome and track your tempo. It's in 15 languages, with no account and no ads.
+- [neural-dsp-presets](https://github.com/SamDozer/neural-dsp-presets): about 1,170 community-made Neural DSP presets, de-duplicated and sorted by gain, band and effect, with an offline search page and Python tools that read the preset files and classify the tones.
 - [listening-queue](https://github.com/SamDozer/listening-queue): a tracker for working through a list of albums, one or two a day, with cover art.
 - [music-history-anki-deck](https://github.com/SamDozer/music-history-anki-deck): a source-cited Anki deck on music history, with images and audio.
 - [footuner-pro-x64](https://github.com/SamDozer/footuner-pro-x64): a dark internet radio player and theme for foobar2000, with station scanning, lyrics and song recognition. Built on smoralis/footuner, with smoralis contributing.
